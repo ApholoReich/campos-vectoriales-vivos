@@ -1,0 +1,19 @@
+# Entorno virtual
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# VSCode
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Salidas generadas
+output/
